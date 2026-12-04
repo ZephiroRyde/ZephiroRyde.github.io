@@ -1,0 +1,3 @@
+# app-ads.txt de ZephiroGames
+# Todavia no hay publicidad en nuestros juegos. Cuando se integre AdMob, agregar aca la linea que da AdMob, por ejemplo:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
